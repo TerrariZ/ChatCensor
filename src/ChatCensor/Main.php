@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace ExamplePlugin;
+namespace ChatCensor;
 
 use TerrariZ\Event\Listener;
 use TerrariZ\Event\Player\PlayerChatEvent;
